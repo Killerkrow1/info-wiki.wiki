@@ -1,0 +1,1 @@
+Yo, this wiki and repository is just for like info that I don't feel like having to explain multiple times over multiple servers. This also likely won't be organized or kept up well, soooooooooo yea, do with that as you will
