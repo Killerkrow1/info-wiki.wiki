@@ -1,3 +1,5 @@
+# OUTDATED, WILL UPDATE EVENTUALLY
+
 So on multiple servers I've been in on Forge versions I have seen people with 128x128 skins also called HD skins. However I don't really see this used over on Fabric, and it's something that's been stopping me from using fabric, so this is now a page to help set that up! For this pages example I am using a 128 Classic Skin
 
 # Step One - Download Customizable Player Models
