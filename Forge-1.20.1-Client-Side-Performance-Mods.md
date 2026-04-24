@@ -13,3 +13,4 @@ Forge 1.20.1
 * [Krypton Reno](https://modrinth.com/mod/krypton-fnp) - Network optimization for mainstream systems
 * [FastLoad](https://modrinth.com/mod/fastload) - Speeds up loading for worlds by lowering the initial chunk count
 * [Smooth Boot](https://modrinth.com/mod/smooth-boot-reloaded) - Changes CPU thread count usage, uses multithreaded tasks, and changes parameters on some executions
+* [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) - Helps if you have a second monitor or switch frequently between windows, pauses the game and lowers the usage when MC isn't the active window
