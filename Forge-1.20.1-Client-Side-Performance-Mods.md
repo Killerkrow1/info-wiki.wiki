@@ -14,3 +14,15 @@ Forge 1.20.1
 * [FastLoad](https://modrinth.com/mod/fastload) - Speeds up loading for worlds by lowering the initial chunk count
 * [Smooth Boot](https://modrinth.com/mod/smooth-boot-reloaded) - Changes CPU thread count usage, uses multithreaded tasks, and changes parameters on some executions
 * [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) - Helps if you have a second monitor or switch frequently between windows, pauses the game and lowers the usage when MC isn't the active window
+* [RuOk](https://modrinth.com/mod/ruok/versions?g=1.20.1&l=forge) - Render optimizations, and changes some graphic renders
+* [Ixeris](https://modrinth.com/mod/ixeris/versions?g=1.20.1&l=forge) - Lowers calculations made by the game when you move around
+* [GPU Booster](https://modrinth.com/mod/gputape/versions?g=1.20.1&l=forge) - Provides DSA and Math Formulas for the GPU to lesson the load
+* [Cull Less Leaves Reforged](https://modrinth.com/mod/cull-less-leaves-reforged/versions?g=1.20.1) - Culls leaves for an up to 9% increase in FPS
+* [BadOptimizations](https://modrinth.com/mod/badoptimizations/versions?g=1.20.1&l=forge) - Makes many small optimizations for bigger optimizations
+* [Accelerated Rendering](https://modrinth.com/mod/acceleratedrendering/versions?g=1.20.1&l=forge) - (ALPHA MOD) fixes entity rendering
+* [Immersive Optimization](https://modrinth.com/mod/immersive-optimization/versions?g=1.20.1&l=forge) - Works on entity tick scheduling
+* [Fast Items](https://modrinth.com/mod/fast-items/versions?g=1.20.1&l=forge) - Makes items faster to render by turning them 2d
+* [AsyncParticles](https://modrinth.com/mod/asyncparticles/versions?g=1.20.1&l=forge) - Renders particles easier and makes Particles more optimized
+* [Vanillin](https://modrinth.com/mod/flw-vanillin/versions?g=1.20.1&l=forge) - Makes block entities and and entities easier using Flywheel
+* [Embeddium Extra](https://modrinth.com/mod/rubidium-extra/versions?g=1.20.1&l=forge) - Adds some performance fixes not in Embeddium
+* [Chloride/Embeddium++](https://modrinth.com/mod/chloride/versions?g=1.20.1&l=forge) - Few main optimizations, adds fixes that aren't in Embeddium
